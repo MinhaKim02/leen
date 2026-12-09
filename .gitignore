@@ -1,0 +1,14 @@
+# backend
+backend/target/
+# frontend
+frontend/node_modules/
+frontend/dist/
+# 기타
+.DS_Store
+.idea/
+.vscode/
+*.iml
+.env
+
+# 유튜브 데이터는 저장소에 올리지 않는다
+backend/src/main/resources/youtube-snapshot.json
